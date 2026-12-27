@@ -12,7 +12,7 @@ python main.py
 ## Team
 | Role | File | Name |
 |---|---|---|
-| Data loader | `loader.py` | |
+| Data loader | `loader.py` | Alfred|
 | Detection analyst | `detector.py` | |
 | Report builder | `report.py` | |
 
